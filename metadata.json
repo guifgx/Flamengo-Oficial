@@ -1,0 +1,6 @@
+{
+  "name": "Flamengo Oficial",
+  "description": "Portal oficial do torcedor do Flamengo com últimas notícias, tabelas e classificação, elenco completo e informações de ingressos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
